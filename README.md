@@ -2,6 +2,8 @@
 
 An Antigravity skill that orchestrates a 5-person AI startup team (**Researcher, Strategist, Copywriter, App & Web Builder, Marketer**) using a **"Files as Memory"** architecture.
 
+> **Full Guide + 3 Industry Examples (Insurance Agent, Psychologist, Digital Analyst):** See [STEP-BY-STEP-GUIDE.md](./STEP-BY-STEP-GUIDE.md).
+
 ---
 
 ## 1. Install the Skill (One-Time)
