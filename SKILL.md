@@ -100,3 +100,5 @@ Before starting a new product or campaign, determine how much existing research 
    - Define the win (outcome, audience, desired feel) before generating, then give specific feedback on clarity, emotion, and length.
 5. **Reference backup:**
    - Whenever full prompt templates, Deep Research checklists, honesty checks, or pro tips are needed for any of the 5 roles, **read `references/5-member-ai-team.md` before executing**.
+6. **Brand ADN onboarding (`_engine/00-founder-profile.md`):**
+   - Whenever a user initializes their workspace or asks to create/update their Brand ADN (`_engine/00-founder-profile.md`), **read `references/adn-de-marca-prompt.md` and execute that interview protocol directly** (do not dump the raw prompt to the user). Save the resulting two-part document (Part 1 — ADN Operativo + Part 2 — ADN Profundo) into `_engine/00-founder-profile.md`, keeping specific SKUs/offers in `products/<slug>/00-offer.md`.
